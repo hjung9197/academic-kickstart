@@ -71,7 +71,7 @@ Credit card interest rates currently average 22%, an 18% spread over the short r
 <br/><br/>
 
 
-**Measuring Investor Learning: From the Paper Era to the Age of AI**.  
+**Measuring Investor Learning: From the Paper Era to the Age of AI**    
 <font size="3"> Co-author: Jaehoon (Kyle) Jung </font> 
 
 <details>
