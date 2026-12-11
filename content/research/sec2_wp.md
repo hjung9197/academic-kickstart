@@ -75,7 +75,7 @@ Credit card interest rates currently average 22%, an 18% spread over the short r
 <font size="3"> Co-author: Jaehoon (Kyle) Jung </font> 
 
 <details>
-<summary><strong>View Abstract&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://libertystreeteconomics.newyorkfed.org/2025/03/why-are-credit-card-rates-so-high/" style="color: rgb(15, 92, 214);">Blog</a></a></strong></summary>
+<summary><strong>View Abstract&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong></summary>
 How quickly and how accurately do investors learn from earnings information, and how has this changed as information has become more abundant and easier to process? We develop a dynamic trading model in which investors differ in sophistication, learn from prices, and process public information gradually. Through structural estimation using earnings announcements from 1984 to 2025, we recover the precision of investors' interpretation, the relevance of earnings to firm valuation, the extent of noise trading, and the share of sophisticated investors. Our estimates suggest that only about 4 percent of investors are sophisticated, yet they have a disproportionate influence on price informativeness because unsophisticated investors learn from prices. Over time, despite major technological change, the precision of investors' interpretation shows no trend, while the value relevance of earnings, the extent of noise trading, and the share of sophisticated investors all decline. Overall, we shed light on the mechanism by which investors learn jointly from prices and earnings and the extent to which prices reflect fundamental information over time.
 </details>  
 <br/><br/>
